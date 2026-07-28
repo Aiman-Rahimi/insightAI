@@ -1,4 +1,4 @@
-# ReportAI — Auto Sales Report Generator
+# InsightAI — Auto Sales Report Generator
 
 A professional, portfolio-quality web app that transforms a CSV sales file into
 a rich, interactive report — with charts, AI-written summaries, and full export.
